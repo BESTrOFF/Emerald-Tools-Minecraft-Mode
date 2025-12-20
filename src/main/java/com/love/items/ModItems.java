@@ -34,7 +34,7 @@ public class ModItems {
     public static final Item EMERALD_SWORD = ItemRegistrator.register(
             "emerald_sword",
             Item::new,
-            new Item.Properties().sword(ModMaterials.EMERALD, 4.5f, 5)
+            new Item.Properties().sword(ModMaterials.EMERALD, 8f, 5)
     );
 
 

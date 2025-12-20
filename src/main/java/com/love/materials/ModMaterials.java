@@ -15,10 +15,10 @@ public class ModMaterials {
 
     public static final ToolMaterial EMERALD = new ToolMaterial(
             BlockTags.INCORRECT_FOR_DIAMOND_TOOL,
-            455,
-            5.0F,
+            1000,
+            8.0F,
             1.5F,
-            22,
+            9,
             EMERALD_REPAIR_TAG
     );
 }
