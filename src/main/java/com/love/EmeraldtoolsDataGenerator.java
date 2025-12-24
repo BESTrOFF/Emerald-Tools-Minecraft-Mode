@@ -1,6 +1,6 @@
 package com.love;
 
-import com.love.recipes.RecipeGenerator;
+import com.love.datagen.RecipeGenerator;
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 

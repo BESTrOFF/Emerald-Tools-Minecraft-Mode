@@ -1,4 +1,4 @@
-package com.love.recipes;
+package com.love.datagen;
 
 
 import com.love.items.ModItems;

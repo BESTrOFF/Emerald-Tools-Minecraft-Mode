@@ -3,6 +3,7 @@ package com.love.items;
 import com.love.materials.ModMaterials;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.item.Item;
 
 
@@ -27,16 +28,14 @@ public class ModItems {
 
     public static final Item EMERALD_HOE = ItemRegistrator.register(
             "emerald_hoe",
-            Item::new,
-            new Item.Properties().hoe(ModMaterials.EMERALD, -1.5f, 5)
-    );
+            properties -> new HoeItem(ModMaterials.EMERALD, 2.5f, 5, properties),
+            new Item.Properties());
 
     public static final Item EMERALD_SWORD = ItemRegistrator.register(
             "emerald_sword",
             Item::new,
             new Item.Properties().sword(ModMaterials.EMERALD, 8f, 5)
     );
-
 
     public static void initialize() {
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)

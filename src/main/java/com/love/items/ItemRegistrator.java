@@ -11,11 +11,11 @@ import net.minecraft.world.item.Item;
 import java.util.function.Function;
 
 public class ItemRegistrator {
-    public static Item register(String name, Function<Item.Properties, Item> itemFactory, Item.Properties settings) {
-        ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM,
-                                                        ResourceLocation.fromNamespaceAndPath(Emeraldtools.MOD_ID, name));
+    public static <T extends Item> T register(String name, Function<Item.Properties, T> itemFactory, Item.Properties properties) {
+        ResourceLocation id = ResourceLocation.fromNamespaceAndPath(Emeraldtools.MOD_ID, name);
+        ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, id);
 
-        Item item = itemFactory.apply(settings.setId(itemKey));
+        T item = itemFactory.apply(properties.setId(itemKey));
 
         Registry.register(BuiltInRegistries.ITEM, itemKey, item);
 
