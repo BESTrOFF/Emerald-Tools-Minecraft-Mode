@@ -10,7 +10,7 @@ import net.minecraft.world.item.ToolMaterial;
 public class ModMaterials {
     private static final TagKey<Item> EMERALD_REPAIR_TAG = TagKey.create(
             Registries.ITEM,
-            ResourceLocation.parse("emeraldtools:emerald_repair_materials")
+            ResourceLocation.parse("minecraft:emerald_tool_materials")
     );
 
     public static final ToolMaterial EMERALD = new ToolMaterial(
